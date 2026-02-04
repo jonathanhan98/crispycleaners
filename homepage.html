@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="description"
+      content="Crispy Cleaners is a one-stop shop offering expert garment care with focus on quality, convenience, and sustainability."
+    />
+
+    <!-- Always include this line of code!!! This will make the width of website match the screen width! -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" href="img/cc.png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule=""
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.js"
+    ></script>
+
+    <script
+      defer
+      src="https://unpkg.com/smoothscroll-polyfill@0.4.4/dist/smoothscroll.min.js"
+    ></script>
+
+    <script defer src="js/script.js"></script>
+
+    <title>Crispy Cleaners &mdash; Clean clothes forever!</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="homepage.html">
+        <img class="logo" alt="Crispy cleaner logo" src="img/logo-new.png" />
+      </a>
+
+      <nav class="main-nav">
+        <ul class="main-nav-list">
+          <li><a class="main-nav-link" href="#about">About Us</a></li>
+          <li>
+            <a class="main-nav-link" href="#testimonials">Reviews</a>
+          </li>
+          <li>
+            <a class="main-nav-link" href="delivery.html" target="_blank"
+              >Pickup & Delivery</a
+            >
+          </li>
+          <li>
+            <a class="main-nav-link" href="services.html" target="_blank"
+              >Services & Prices</a
+            >
+          </li>
+          <li>
+            <a class="main-nav-link nav-cta" href="#cta">Connect with Us</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="btn-mobile-nav">
+        <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+        <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+      </button>
+    </header>
+
+    <main>
+      <section class="section-main">
+        <div class="main">
+          <div class="main-text-box">
+            <h1 class="heading-primary">
+              Your Clothes, Crispy Clean Every Time!
+            </h1>
+            <p class="main-description">
+              <span
+                >*Same Day Pickup with Free Delivery in 24 Hours!<br />
+                *Same Day Dry Cleaning with Great Prices!
+              </span>
+            </p>
+            <a href="delivery.html" class="btn btn--full margin-right-sm">
+              Schedule Pickup
+            </a>
+
+            <a href="#about" class="btn btn--outline">Learn more &darr;</a>
+            <!-- <div class="delivered-meals">
+              <div class="delivered-imgs">
+                <img src="img/customers/tyler.png" alt="Customer photo" />
+                <img src="img/customers/bryan.png" alt="Customer photo" />
+                <img src="img/customers/daniel-c.png" alt="Customer photo" />
+                <img src="img/customers/howard-jang.png" alt="Customer photo" />
+                <img src="img/customers/jimmy.png" alt="Customer photo" />
+                <img src="img/customers/chae.png" alt="Customer photo" />
+              </div>
+              <p class="delivered-text">
+                <span>1,000+</span> pickup and delivery orders since April of
+                2024!
+              </p>
+            </div> -->
+          </div>
+          <div class="main-img-box">
+            <picture>
+              <!-- <video 
+                class="video"
+                autoplay
+                loop
+                muted
+                src="img/video.mp4"
+              ></video> -->
+              <video autoplay loop muted playsinline>
+                <source src="img/video.mp4" type="video/mp4" />
+                Your browswer does not support the video tag
+              </video>
+            </picture>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-featured">
+        <div class="container">
+          <h2 class="heading-featured-in">Partnership with</h2>
+          <div class="partner-grouping">
+            <div class="partner-logo">
+              <img
+                src="img/ihateironing/ihateironing-logo.png"
+                alt="iHateIroning Logo"
+              />
+            </div>
+            <div class="partner-text">
+              <p class="partner-description">
+                As a partner of
+                <span class="bold">IHateIroning</span>, we are part of an
+                exclusive network of the best dry cleaners, ensuring you receive
+                top-notch service every time.
+              </p>
+            </div>
+          </div>
+          <div class="partner-review">
+            <img
+              src="img/ihateironing/ihateironing-reviews.png"
+              alt="iHateIroning Reviews"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section-about" id="about">
+        <div class="container">
+          <span class="subheading">About Us</span>
+          <h2 class="heading-secondary">
+            Family-Owned Dry Cleaners opened in March 2024!
+          </h2>
+        </div>
+        <div class="container grid grid--2-cols grid--center-v">
+          <div class="about-text-box">
+            <p class="about-number">North Jersey's Premier Dry Cleaner</p>
+            <h3 class="heading-tertiary">
+              Convenient. Reliable. Personalized.
+            </h3>
+            <p class="about-description">
+              Crispy Cleaners is a proud family-owned dry cleaner dedicated to
+              providing exceptional garment care with a personal touch. As a
+              local business, we take pride in serving our community with the
+              same level of care and attention we give to our own. Whether it's
+              everyday clothes or delicate fabrics, you can trust our
+              experienced team to handle each item with precision, ensuring
+              top-quality results every time. At Crispy Cleaners, we combine
+              family values with professional service to make your dry cleaning
+              experience convenient, reliable, and worry-free.
+            </p>
+          </div>
+
+          <div class="about-img-box">
+            <img src="img/hours.png" class="about-img" alt="Business Hours" />
+          </div>
+        </div>
+        <div class="container grid grid--4-cols grid--center-v">
+          <div class="rectangle">
+            <img src="img/check.png" alt="Clipart" class="clipart" />Quality Dry
+            Cleaning and Laundry Services
+          </div>
+          <div class="rectangle">
+            <img src="img/family.png" alt="Clipart" class="clipart" />Family
+            Owned and Operated
+          </div>
+          <div class="rectangle">
+            <img src="img/heart.png" alt="Clipart" class="clipart" />Amazing
+            Customer Service
+          </div>
+          <div class="rectangle">
+            <img src="img/star.png" alt="Clipart" class="clipart" />100%
+            Customer Satisfaction
+          </div>
+        </div>
+      </section>
+
+      <section class="section-testimonials" id="testimonials">
+        <div class="testimonials-container">
+          <span class="subheading">Reviews</span>
+          <h2 class="heading-secondary">"My Go-To One-Stop Shop"</h2>
+
+          <div class="testimonials">
+            <figure class="testimonial">
+              <img
+                class="testimonial-img"
+                alt="Photo of customer Chae Chong"
+                src="img/customers/chae.png"
+              />
+              <img class="review-img" alt="Review" src="img/review.png" />
+              <blockquote class="testimonial-text">
+                Under new management. Super nice guys and so helpful. A plenty
+                of parking space right in front of the store! I’m very much
+                looking forward to use their service!!
+              </blockquote>
+              <p class="testimonial-name">&mdash; Chae Chong</p>
+            </figure>
+
+            <figure class="testimonial">
+              <img
+                class="testimonial-img"
+                alt="Photo of customer Bryan Douredjian"
+                src="img/customers/bryan.png"
+              />
+              <img class="review-img" alt="Review" src="img/review.png" />
+              <blockquote class="testimonial-text">
+                Very friendly and professional staff that does excellent work!
+                Really happy with the way my suit turned out. Thank you!
+              </blockquote>
+              <p class="testimonial-name">&mdash; Bryan Douredjian</p>
+            </figure>
+
+            <figure class="testimonial">
+              <img
+                class="testimonial-img"
+                alt="Photo of customer Hannah Kang"
+                src="img/customers/hannah.png"
+              />
+              <img class="review-img" alt="Review" src="img/review.png" />
+              <blockquote class="testimonial-text">
+                The two guys working there were very friendly and prices were
+                super reasonable! Laundromat is also attached so it's convenient
+                for people to do laundry as well. I'm going to be coming here
+                from now on.
+              </blockquote>
+              <p class="testimonial-name">&mdash; Hannah Kang</p>
+            </figure>
+
+            <figure class="testimonial">
+              <img
+                class="testimonial-img"
+                alt="Photo of customer Howard Jang"
+                src="img/customers/howard-jang.png"
+              />
+              <img class="review-img" alt="Review" src="img/review.png" />
+              <blockquote class="testimonial-text">
+                Had to drop off a suit and get some other suits ready for
+                wedding season! They were able to get the yellow off my shirts
+                and clear and press all 3 of my suits! Thank you!
+              </blockquote>
+              <p class="testimonial-name">&mdash; Howard Jang</p>
+            </figure>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery-item">
+            <img
+              src="img/gallery/gallery-1.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+            <!-- <figcaption>Caption</figcaption> -->
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/gallery/gallery-2.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/gallery/gallery-3.png"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/gallery/gallery-6.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/service.png"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/gallery/gallery-5.jpeg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/outside.png"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/gallery/gallery-15.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/gallery/gallery-9.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/gallery/gallery-10.jpeg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/gallery/gallery-13.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/gallery/gallery-11.jpg"
+              alt="Photo of beautifully
+            arranged food"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section-cta" id="cta">
+        <div class="container">
+          <div class="cta">
+            <div class="cta-text-box">
+              <h2 class="heading-secondary">CONTACT US</h2>
+              <p class="cta-text">
+                Fill out the form and a Crispy Cleaners representative will
+                contact you with further details.
+              </p>
+
+              <form class="cta-form" name="sign-up" netlify>
+                <div>
+                  <label for="full-name">Full Name</label>
+                  <input
+                    id="full-name"
+                    type="text"
+                    placeholder="John Smith"
+                    name="full-name"
+                    required
+                  />
+                </div>
+
+                <div>
+                  <label for="email">Email address</label>
+                  <input
+                    id="email"
+                    type="email"
+                    placeholder="me@example.com"
+                    name="email"
+                    required
+                  />
+                </div>
+
+                <div>
+                  <label for="select-where">Comments</label>
+                  <input
+                    id="comment"
+                    type="comment"
+                    placeholder="Enter text here"
+                    name="comment"
+                    required
+                  />
+                </div>
+
+                <button class="btn btn--form">Submit</button>
+
+                <!-- <input type="checkbox" />
+                <input type="number" /> -->
+              </form>
+            </div>
+            <div
+              class="cta-img-box"
+              role="img"
+              aria-label="Woman enjoying food"
+            ></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container grid grid--footer">
+        <div class="logo-col">
+          <a href="homepage.html" class="footer-logo">
+            <img class="logo" alt="Omnifood logo" src="img/logo-new.png" />
+          </a>
+
+          <ul class="social-links">
+            <li>
+              <a class="footer-link" href="#"
+                ><ion-icon class="social-icon" name="logo-instagram"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a class="footer-link" href="#"
+                ><ion-icon class="social-icon" name="logo-facebook"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a class="footer-link" href="#"
+                ><ion-icon class="social-icon" name="logo-twitter"></ion-icon
+              ></a>
+            </li>
+          </ul>
+
+          <p class="copyright">
+            Copyright &copy; <span class="year">2027</span> by Crispy Cleaners.
+            All rights reserved.
+          </p>
+        </div>
+
+        <div class="address-col">
+          <p class="footer-heading">Contact us</p>
+          <address class="contacts">
+            <p class="address">514 Shaler Blvd., Ridgefield, NJ 07657</p>
+            <p>
+              <a class="footer-link" href="tel:415-201-6370">201-945-8520</a
+              ><br />
+              <a class="footer-link" href="mailto:hello@omnifood.com"
+                >haggaikim33@gmail.com</a
+              >
+            </p>
+          </address>
+        </div>
+
+        <nav class="nav-col">
+          <p class="footer-heading">Account</p>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#">Create account</a></li>
+            <li><a class="footer-link" href="#">Sign in</a></li>
+            <li><a class="footer-link" href="#">iOS app</a></li>
+            <li><a class="footer-link" href="#">Android app</a></li>
+          </ul>
+        </nav>
+
+        <nav class="nav-col">
+          <p class="footer-heading">Company</p>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#about">About Us</a></li>
+            <li><a class="footer-link" href="#">For Business</a></li>
+            <li><a class="footer-link" href="#">Affiliated partners</a></li>
+            <li><a class="footer-link" href="#">Careers</a></li>
+          </ul>
+        </nav>
+
+        <nav class="nav-col">
+          <p class="footer-heading">Resources</p>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#">FAQs</a></li>
+            <li><a class="footer-link" href="#">Help center</a></li>
+            <li><a class="footer-link" href="#">Privacy & terms</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
